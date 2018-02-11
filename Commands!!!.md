@@ -10,4 +10,3 @@ Available commands as of 2/10/2018:
 * |h - ummmm...; 
 * |restart - Shows when and how many times this bot has been restarted. 
 * |WhoAreYou? - Explains who the bot is.
-What other commands should I add? Comment below!
